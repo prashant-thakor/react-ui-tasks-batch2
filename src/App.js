@@ -1,12 +1,7 @@
-import React from "react";
-import CardList from "./components/CardList";
+import SidebarLayout from "./components/SidebarLayout";
 
 function App() {
-  return (
-    <div>
-      <CardList />
-    </div>
-  );
+  return <SidebarLayout />;
 }
 
 export default App;
